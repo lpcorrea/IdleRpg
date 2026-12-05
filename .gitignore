@@ -1,0 +1,43 @@
+## .NET / C# Build outputs
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+## Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+*.rsuser
+*.cache
+*.nupkg
+*.snupkg
+
+## JetBrains Rider
+.idea/
+RiderHome/
+*.sln.iml
+
+## Test & Coverage
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.coverage
+*.coveragexml
+
+## OS & Diversos
+.DS_Store
+Thumbs.db
+appsettings.Development.json
