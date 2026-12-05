@@ -1,15 +1,15 @@
 ﻿using IdleRpg.Domain.Entities.Enemys;
 using IdleRpg.Domain.Entities.Hero;
+using IdleRpg.Domain.Services;
 using IdleRpg.Domain.Services.Interfaces;
 
-ICombatService combatService;
+ICombatService combatService = new CombatService();
 
-var name = "";
+Console.WriteLine("Qual seu nome?\n");
+string name = Console.ReadLine();
 
-
-
-Hero hero = Hero.StartBasicCharacter(name);
-Goblin goblin = new Goblin();
+Hero hero = Hero.StartDefaultCharacter(name);
+Goblin goblin = Goblin.StartDefaultGoblin();
 
 Console.Clear();
 
@@ -23,6 +23,6 @@ string escolha = Console.ReadLine();
 Console.Clear();
 switch (escolha)
 {
-    case "1": bool combatResult = combatService.Combater(hero,  goblin); break;
-    case "2": combatService.TryFlee(hero, goblin); break;
+    case "1": bool result = combatService.Combater(hero,  goblin); break;
+    case "2": bool result = combatService.TryFlee(hero, goblin); break;
 }

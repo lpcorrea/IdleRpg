@@ -12,7 +12,7 @@ public class Hero : IEntity
     public int BaseDamage { get; set; }
     public int BaseArmor { get; set; }
 
-    public static Hero StartBasicCharacter(string name)
+    public static Hero StartDefaultCharacter(string name)
     {
         return new Hero
         {
