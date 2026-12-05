@@ -1,0 +1,14 @@
+/home/luiz/dev/IdleRpg/bin/Debug/net10.0/IdleRpg
+/home/luiz/dev/IdleRpg/bin/Debug/net10.0/IdleRpg.deps.json
+/home/luiz/dev/IdleRpg/bin/Debug/net10.0/IdleRpg.runtimeconfig.json
+/home/luiz/dev/IdleRpg/bin/Debug/net10.0/IdleRpg.dll
+/home/luiz/dev/IdleRpg/bin/Debug/net10.0/IdleRpg.pdb
+/home/luiz/dev/IdleRpg/obj/Debug/net10.0/IdleRpg.GeneratedMSBuildEditorConfig.editorconfig
+/home/luiz/dev/IdleRpg/obj/Debug/net10.0/IdleRpg.AssemblyInfoInputs.cache
+/home/luiz/dev/IdleRpg/obj/Debug/net10.0/IdleRpg.AssemblyInfo.cs
+/home/luiz/dev/IdleRpg/obj/Debug/net10.0/IdleRpg.csproj.CoreCompileInputs.cache
+/home/luiz/dev/IdleRpg/obj/Debug/net10.0/IdleRpg.dll
+/home/luiz/dev/IdleRpg/obj/Debug/net10.0/refint/IdleRpg.dll
+/home/luiz/dev/IdleRpg/obj/Debug/net10.0/IdleRpg.pdb
+/home/luiz/dev/IdleRpg/obj/Debug/net10.0/IdleRpg.genruntimeconfig.cache
+/home/luiz/dev/IdleRpg/obj/Debug/net10.0/ref/IdleRpg.dll
