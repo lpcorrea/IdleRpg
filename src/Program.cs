@@ -3,7 +3,8 @@ using IdleRpg.Domain.Entities.Hero;
 using IdleRpg.Domain.Services;
 using IdleRpg.Domain.Services.Interfaces;
 
-ICombatService combatService = new CombatService();
+IDiceService dice = new DiceService();
+CombatService combatService = new CombatService(dice);
 
 Console.WriteLine("Qual seu nome?\n");
 string name = Console.ReadLine();
@@ -21,8 +22,9 @@ Console.WriteLine("O que quer fazer?\n" +
                   "[2] Fugir");
 string escolha = Console.ReadLine();
 Console.Clear();
+bool result;
 switch (escolha)
 {
-    case "1": bool result = combatService.Combater(hero,  goblin); break;
-    case "2": bool result = combatService.TryFlee(hero, goblin); break;
+    case "1": result = combatService.Combater(goblin, hero); break;
+    case "2": result = combatService.TryFlee(hero, goblin); break;
 }
